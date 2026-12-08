@@ -128,7 +128,8 @@
     },
     "brand": {
       "downloadCvEn": "Télécharger le CV EN",
-      "downloadCvFr": "Télécharger le CV FR"
+      "downloadCvFr": "Télécharger le CV FR",
+      "downloadCvEnATS": "Télécharger le CV ATS"
     },
     "theme": {
       "light": "Clair",
